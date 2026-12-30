@@ -23,13 +23,15 @@ To address the security issue, the network security team implemented the followi
 - An IDS/IPS system to filter suspicious ICMP traffic.
 
 ## 4. NIST CSF
-The incident is analyzed using the five functions of the NIST Cybersecurity Framework:
+The incident is analyzed using the five functions of the NIST Cybersecurity Framework 1.0:
 
 1. **Identify:** Identify the affected assets, security vulnerabilities, and potential risks.
 2. **Protect:** Establish security measures to prevent or reduce the impact of future incidents.
 3. **Detect:** Identify suspicious activities and improve network monitoring capabilities.
 4. **Respond:** Develop procedures to contain, investigate, and manage security incidents.
 5. **Recover:** Restore affected systems and network services to normal operation.
+
+- **Version Note:** This activity uses NIST Cybersecurity Framework (CSF) v1.0 rather than the newer CSF v2.0. CSF 2.0 introduces a sixth function, **Govern**, which focuses on establishing, communicating, and monitoring an organization's cybersecurity risk management strategy, expectations, and policies.
 
 ## 5. Learning Objective
 This activity demonstrates my understanding of cybersecurity incident analysis and how the NIST Cybersecurity Framework can be applied to identify security risks, evaluate incidents, and develop appropriate security improvements.
